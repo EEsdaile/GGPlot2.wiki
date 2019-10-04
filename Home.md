@@ -41,7 +41,8 @@
 `ggplot(omitted, aes(y=S5.Pass.Fail, x=YOB, fill=Pass.Fail))+`
   `geom_bar(stat="identity", color="white", position="dodge")`
 
-#same as above, but with the x axis split into seperate charts
+
+#same as above, but with the x axis split into separate charts
 `ggplot(omitted, aes(y=S5.Pass.Fail, x=YOB, fill=Pass.Fail))+`
   `geom_bar(stat="identity", color="white", position="dodge")+`
   `facet_wrap(~YOB)`
